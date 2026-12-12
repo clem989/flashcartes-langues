@@ -31,3 +31,8 @@ Séries, gels, flashcartes ajoutées et réglages sont stockés sur l'appareil
 l'adresse du site : changer de domaine (Netlify → GitHub Pages) repart d'une
 base vierge. Pensez à utiliser **Réglages → Sauvegarder mes données** avant de
 migrer, puis à réimporter le fichier une fois sur la nouvelle adresse.
+
+## Crédits des données
+
+- **Phonétique anglaise** : dérivée de [Britfone](https://github.com/JoseLlarena/Britfone) (José Llarena), licence MIT — Copyright (c) 2017 by Jose Llarena. Le texte de la licence MIT s'applique à ces données.
+- **Phrases d'exemple anglais–français** : issues de [Tatoeba](https://tatoeba.org), licence CC BY 2.0 FR, via le jeu de données *sentence-transformers/parallel-sentences-tatoeba*.
